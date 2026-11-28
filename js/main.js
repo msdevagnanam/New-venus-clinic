@@ -9,21 +9,32 @@
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // =========================================================================
-  // 1. HEADER SCROLL BEHAVIOR
+  // 1. HEADER SCROLL BEHAVIOR & BACK TO TOP BUTTON
   // =========================================================================
   const header = document.getElementById('header');
+  const backToTopBtn = document.getElementById('backToTop');
 
-  function handleHeaderScroll() {
-    if (!header) return;
-    if (window.scrollY > 40) {
-      header.classList.add('scrolled');
-    } else {
-      header.classList.remove('scrolled');
+  function handleWindowScroll() {
+    const y = window.scrollY;
+    if (header) {
+      header.classList.toggle('scrolled', y > 40);
+    }
+    if (backToTopBtn) {
+      backToTopBtn.classList.toggle('visible', y > 320);
     }
   }
 
-  window.addEventListener('scroll', handleHeaderScroll, { passive: true });
-  handleHeaderScroll();
+  window.addEventListener('scroll', handleWindowScroll, { passive: true });
+  handleWindowScroll();
+
+  if (backToTopBtn) {
+    backToTopBtn.addEventListener('click', function () {
+      window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion ? 'auto' : 'smooth',
+      });
+    });
+  }
 
   // =========================================================================
   // 2. MOBILE NAVIGATION

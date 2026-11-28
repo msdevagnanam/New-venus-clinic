@@ -4135,3 +4135,434 @@ section,
 .cta-banner::after {
   background: radial-gradient(circle at 10% 85%, rgba(9, 211, 188, 0.1) 0%, transparent 55%);
 }
+
+/* ==========================================================================
+   28. SCROLL-ACTIVATED FLOATING PILL NAVBAR & BACK-TO-TOP CONTROL
+   ========================================================================== */
+
+/* Docked edge-to-edge navbar at top of page */
+.header {
+  top: 0;
+  left: 0;
+  right: 0;
+  max-width: none;
+  margin-inline: 0;
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid transparent;
+  border-bottom-color: rgba(7, 20, 71, 0.06);
+  box-shadow: 0 2px 10px rgba(7, 20, 71, 0.03);
+  transition:
+    top 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    left 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    right 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    border-radius 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.32s ease,
+    border-color 0.32s ease,
+    box-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.header > .container {
+  max-width: 1248px;
+  margin-inline: auto;
+  padding-inline: var(--space-6);
+}
+
+.header__inner {
+  height: 78px;
+  transition: height 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.header__logo img {
+  transition: height 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Smoothly morphs into centered floating bar when scrolled (scrollY > 40) */
+.header.scrolled {
+  top: 12px;
+  left: max(20px, calc(50% - 624px));
+  right: max(20px, calc(50% - 624px));
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.96);
+  border-color: rgba(9, 211, 188, 0.28);
+  border-bottom-color: rgba(9, 211, 188, 0.28);
+  box-shadow: 0 14px 38px rgba(7, 20, 71, 0.13);
+}
+
+.header.scrolled .header__inner {
+  height: 64px;
+}
+
+/* Keep Services hover/open dropdown anchored cleanly below docked & floating navbar */
+.nav-dropdown::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 16px;
+}
+
+.nav-dropdown__menu {
+  top: calc(100% + 12px);
+}
+
+.hero {
+  padding-top: 120px;
+}
+
+.page-header {
+  padding-top: 124px;
+}
+
+@media (max-width: 1024px) {
+  .header > .container {
+    padding-inline: var(--space-5);
+  }
+
+  .header__inner {
+    height: 72px;
+  }
+
+  .header.scrolled {
+    top: 10px;
+    left: 16px;
+    right: 16px;
+    border-radius: 14px;
+  }
+
+  .header.scrolled .header__inner {
+    height: 62px;
+  }
+
+  .page-header {
+    padding-top: 112px;
+  }
+}
+
+@media (max-width: 640px) {
+  .header > .container {
+    padding-inline: var(--space-4);
+  }
+
+  .header__inner {
+    height: 64px;
+  }
+
+  .header__logo img {
+    height: 28px;
+  }
+
+  .header.scrolled {
+    top: 8px;
+    left: 12px;
+    right: 12px;
+    border-radius: 12px;
+  }
+
+  .header.scrolled .header__inner {
+    height: 56px;
+  }
+
+  .header.scrolled .header__logo img {
+    height: 25px;
+  }
+
+  .hero {
+    padding-top: 98px;
+  }
+
+  .page-header {
+    padding-top: 96px;
+  }
+}
+
+@media (max-width: 374px) {
+  .header__logo img {
+    height: 25px;
+  }
+
+  .header.scrolled .header__logo img {
+    height: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header,
+  .header__inner,
+  .header__logo img {
+    transition-duration: 0.01ms;
+  }
+}
+
+/* Back to Top Floating Button (stacked cleanly above WhatsApp button) */
+.back-to-top {
+  position: fixed;
+  right: calc(var(--space-8) + 4px);
+  bottom: calc(var(--space-8) + 56px + 12px);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-navy);
+  color: var(--color-white);
+  border: 1.5px solid rgba(9, 211, 188, 0.45);
+  box-shadow: 0 8px 24px rgba(7, 20, 71, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: var(--z-sticky);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px) scale(0.92);
+  pointer-events: none;
+  transition: opacity var(--transition-base), visibility var(--transition-base), transform var(--transition-base), background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.back-to-top:hover,
+.back-to-top:focus-visible {
+  background: var(--color-primary);
+  color: var(--color-navy);
+  border-color: var(--color-primary);
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 10px 26px rgba(9, 211, 188, 0.35);
+}
+
+.back-to-top svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 640px) {
+  .back-to-top {
+    right: 18px;
+    bottom: calc(16px + 48px + 10px);
+    width: 44px;
+    height: 44px;
+  }
+
+  .back-to-top svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* ==========================================================================
+   29. DEEP NAVY UTILITY TOP BAR (ABOVE MAIN NAVBAR)
+   ========================================================================== */
+
+.header__topbar {
+  background: var(--color-navy);
+  color: rgba(255, 255, 255, 0.92);
+  font-size: var(--font-size-xs);
+  line-height: 1;
+  max-height: 44px;
+  opacity: 1;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(9, 211, 188, 0.18);
+  transition: max-height 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, border-color 0.25s ease;
+}
+
+.header.scrolled .header__topbar {
+  max-height: 0;
+  opacity: 0;
+  border-bottom-color: transparent;
+}
+
+.header__topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  height: 38px;
+}
+
+.header__topbar-left,
+.header__topbar-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.header__topbar-link,
+.header__topbar-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  transition: color var(--transition-fast);
+}
+
+.header__topbar-link svg {
+  width: 13px;
+  height: 13px;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.header__topbar-link:hover {
+  color: var(--color-primary);
+}
+
+.header__topbar-secondary::before {
+  content: '/';
+  color: rgba(255, 255, 255, 0.32);
+  margin-right: var(--space-2);
+}
+
+.header__topbar-secondary {
+  margin-left: calc(var(--space-2) * -1);
+}
+
+.header__topbar-mail {
+  padding-left: var(--space-3);
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.header__topbar-email-short {
+  display: none;
+}
+
+.header__topbar-hours {
+  color: rgba(255, 255, 255, 0.72);
+  white-space: nowrap;
+}
+
+.header__topbar-wa {
+  color: #5ef399;
+  font-weight: var(--font-weight-semibold);
+}
+
+.header__topbar-wa:hover {
+  color: var(--color-primary);
+}
+
+.header__topbar-wa svg {
+  width: 14px;
+  height: 14px;
+  color: #25D366;
+  flex-shrink: 0;
+}
+
+/* Adjust top clearance to account for top utility bar + main navbar */
+.hero {
+  padding-top: 150px;
+}
+
+.page-header {
+  padding-top: 152px;
+}
+
+@media (max-width: 1120px) {
+  .header__topbar-hours {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header__topbar > .container {
+    padding-inline: var(--space-5);
+  }
+
+  .hero {
+    padding-top: 140px;
+  }
+
+  .page-header {
+    padding-top: 142px;
+  }
+}
+
+@media (max-width: 860px) {
+  .header__topbar-secondary {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .header__topbar > .container {
+    padding-inline: var(--space-4);
+  }
+
+  .header__topbar-inner {
+    height: 34px;
+    gap: var(--space-2);
+  }
+
+  .header__topbar-left {
+    gap: var(--space-2);
+  }
+
+  .header__topbar-email-full,
+  .header__topbar-wa-num {
+    display: none;
+  }
+
+  .header__topbar-email-short {
+    display: inline;
+  }
+
+  .header__topbar-mail {
+    padding-left: var(--space-2);
+  }
+
+  .header__topbar-link,
+  .header__topbar-wa {
+    font-size: 0.72rem;
+    gap: 4px;
+  }
+
+  .hero {
+    padding-top: 124px;
+  }
+
+  .page-header {
+    padding-top: 126px;
+  }
+}
+
+@media (max-width: 374px) {
+  .header__topbar-link,
+  .header__topbar-wa {
+    font-size: 0.68rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header__topbar {
+    transition-duration: 0.01ms;
+  }
+}
+
+/* ==========================================================================
+   30. FOOTER SOCIAL ICON LINKS POLISH
+   ========================================================================== */
+
+.footer__social {
+  flex-wrap: wrap;
+}
+
+.footer__social-link {
+  color: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footer__social-link:hover,
+.footer__social-link:focus-visible {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-navy);
+  transform: translateY(-2px);
+}
