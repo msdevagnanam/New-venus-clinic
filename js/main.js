@@ -43,18 +43,40 @@
   const mobileNav = document.getElementById('mobileNav');
 
   let mobileBackdrop = null;
+  let setMobileSubmenuOpen = null;
 
   function closeMobileNav() {
     if (!menuToggle || !mobileNav) return;
     mobileNav.classList.remove('open');
     mobileNav.setAttribute('aria-hidden', 'true');
     if (mobileBackdrop) mobileBackdrop.classList.remove('open');
+    if (typeof setMobileSubmenuOpen === 'function') setMobileSubmenuOpen(false);
     menuToggle.classList.remove('active');
     menuToggle.setAttribute('aria-expanded', 'false');
     document.body.style.overflow = '';
   }
 
   if (menuToggle && mobileNav) {
+    // Wire collapsible Services submenu inside tablet/mobile drawer
+    const mobileAccordion = mobileNav.querySelector('.mobile-nav__accordion');
+    const mobileSubToggle = mobileNav.querySelector('.mobile-nav__sub-toggle');
+    const mobileSubPanel = mobileNav.querySelector('.mobile-nav__sub');
+
+    setMobileSubmenuOpen = function (open) {
+      if (!mobileAccordion || !mobileSubToggle || !mobileSubPanel) return;
+      mobileAccordion.classList.toggle('open', open);
+      mobileSubToggle.setAttribute('aria-expanded', String(open));
+      mobileSubPanel.setAttribute('aria-hidden', String(!open));
+    };
+
+    if (mobileAccordion && mobileSubToggle && mobileSubPanel) {
+      setMobileSubmenuOpen(false);
+      mobileSubToggle.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        setMobileSubmenuOpen(!mobileAccordion.classList.contains('open'));
+      });
+    }
     // Inject dimmed backdrop for tablet slide-over drawer
     mobileBackdrop = document.createElement('div');
     mobileBackdrop.className = 'mobile-nav-backdrop';

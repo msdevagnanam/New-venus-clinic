@@ -122,14 +122,21 @@
     <a href="index.html" class="mobile-nav__link active">Home</a>
     <a href="about.html" class="mobile-nav__link">About Us</a>
     <a href="doctors.html" class="mobile-nav__link">Doctors</a>
-    <a href="services.html" class="mobile-nav__link">Medical Services</a>
-    <div class="mobile-nav__sub">
-      <a href="services.html#consultation" class="mobile-nav__sub-link">Cardiac Consultation</a>
-      <a href="services.html#ecg" class="mobile-nav__sub-link">ECG</a>
-      <a href="services.html#echo" class="mobile-nav__sub-link">2D ECHO</a>
-      <a href="services.html#tmt" class="mobile-nav__sub-link">TMT &amp; Holter Studies</a>
-      <a href="services.html#interventional" class="mobile-nav__sub-link">Interventional Cardiology</a>
-      <a href="services.html#lab" class="mobile-nav__sub-link">Lab Services &amp; Pharmacy</a>
+    <div class="mobile-nav__accordion">
+      <div class="mobile-nav__accordion-head">
+        <a href="services.html" class="mobile-nav__link mobile-nav__accordion-link">Medical Services</a>
+        <button type="button" class="mobile-nav__sub-toggle" aria-expanded="false" aria-controls="mobileServicesSubmenu" aria-label="Toggle Medical Services submenu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="mobile-nav__sub" id="mobileServicesSubmenu" aria-hidden="true">
+        <a href="services.html#consultation" class="mobile-nav__sub-link">Cardiac Consultation</a>
+        <a href="services.html#ecg" class="mobile-nav__sub-link">ECG</a>
+        <a href="services.html#echo" class="mobile-nav__sub-link">2D ECHO</a>
+        <a href="services.html#tmt" class="mobile-nav__sub-link">TMT &amp; Holter Studies</a>
+        <a href="services.html#interventional" class="mobile-nav__sub-link">Interventional Cardiology</a>
+        <a href="services.html#lab" class="mobile-nav__sub-link">Lab Services &amp; Pharmacy</a>
+      </div>
     </div>
     <a href="packages.html" class="mobile-nav__link">Health Packages</a>
     <a href="articles.html" class="mobile-nav__link">Articles</a>
@@ -852,14 +859,11 @@
           <div class="cta-banner__content">
             <span class="section-label" style="color: var(--color-primary);">Schedule Your Visit</span>
             <h2 class="cta-banner__title">Book an Appointment With New Venus Clinic</h2>
-            <p class="cta-banner__text">Choose the scheduling option that works best for you — submit an online appointment request, use our live WordPress booking portal, call reception, or message on WhatsApp.</p>
+            <p class="cta-banner__text">Choose the scheduling option that works best for you — submit an online appointment request, call reception, or message on WhatsApp.</p>
             <div class="cta-banner__actions">
               <a href="appointments.html" class="btn btn--primary btn--lg">
                 Request Appointment
                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-              <a href="https://newvenusclinic.com/wpbc-booking/" target="_blank" rel="noopener noreferrer" class="btn btn--white btn--lg">
-                Live Booking Portal
               </a>
             </div>
           </div>

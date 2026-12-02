@@ -98,14 +98,21 @@
     <a href="index.html" class="mobile-nav__link">Home</a>
     <a href="about.html" class="mobile-nav__link">About Us</a>
     <a href="doctors.html" class="mobile-nav__link">Doctors</a>
-    <a href="services.html" class="mobile-nav__link">Medical Services</a>
-    <div class="mobile-nav__sub">
-      <a href="services.html#consultation" class="mobile-nav__sub-link">Cardiac Consultation</a>
-      <a href="services.html#ecg" class="mobile-nav__sub-link">ECG</a>
-      <a href="services.html#echo" class="mobile-nav__sub-link">2D ECHO</a>
-      <a href="services.html#tmt" class="mobile-nav__sub-link">TMT &amp; Holter Studies</a>
-      <a href="services.html#interventional" class="mobile-nav__sub-link">Interventional Cardiology</a>
-      <a href="services.html#lab" class="mobile-nav__sub-link">Lab Services &amp; Pharmacy</a>
+    <div class="mobile-nav__accordion">
+      <div class="mobile-nav__accordion-head">
+        <a href="services.html" class="mobile-nav__link mobile-nav__accordion-link">Medical Services</a>
+        <button type="button" class="mobile-nav__sub-toggle" aria-expanded="false" aria-controls="mobileServicesSubmenu" aria-label="Toggle Medical Services submenu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="mobile-nav__sub" id="mobileServicesSubmenu" aria-hidden="true">
+        <a href="services.html#consultation" class="mobile-nav__sub-link">Cardiac Consultation</a>
+        <a href="services.html#ecg" class="mobile-nav__sub-link">ECG</a>
+        <a href="services.html#echo" class="mobile-nav__sub-link">2D ECHO</a>
+        <a href="services.html#tmt" class="mobile-nav__sub-link">TMT &amp; Holter Studies</a>
+        <a href="services.html#interventional" class="mobile-nav__sub-link">Interventional Cardiology</a>
+        <a href="services.html#lab" class="mobile-nav__sub-link">Lab Services &amp; Pharmacy</a>
+      </div>
     </div>
     <a href="packages.html" class="mobile-nav__link">Health Packages</a>
     <a href="articles.html" class="mobile-nav__link active">Articles</a>
