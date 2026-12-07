@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Health articles, clinical case updates, and preventive heart care resources from New Venus Clinic, Selaiyur, Chennai." />
+  <meta name="description" content="Clinical case reports, Apollo OMR press milestones in English, Tamil, Hindi &amp; Telugu, and preventive heart care guides from New Venus Clinic, Chennai." />
   <link rel="canonical" href="https://newvenusclinic.com/articles/" />
   <meta property="og:title" content="Health Articles & Resources — New Venus Clinic" />
-  <meta property="og:description" content="Clinical updates, cardiovascular health education, and preventive care guides from New Venus Clinic." />
+  <meta property="og:description" content="Read full clinical coverage, multilingual medical press reports, and preventive cardiology guides from New Venus Clinic." />
   <meta property="og:type" content="website" />
   <title>Health Articles &amp; Resources — New Venus Clinic</title>
   <link rel="stylesheet" href="css/styles.css" />
@@ -130,49 +130,210 @@
         <div class="page-header__breadcrumb">
           <a href="index.html">Home</a>
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-          <span>Articles</span>
+          <a href="articles.html">Our Articles</a>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          <span>Full Library</span>
         </div>
-        <h1 class="page-header__title">Health Articles &amp; Clinical Resources</h1>
-        <p class="page-header__subtitle">Clinical updates, cardiovascular education, and preventive care resources published by New Venus Clinic.</p>
+        <h1 class="page-header__title">Our Articles &amp; Clinical News</h1>
+        <p class="page-header__subtitle">Click any article below to open and read the full report — including press milestones in English, Tamil, Hindi, Telugu, and preventive heart guides.</p>
       </div>
     </div>
 
     <!-- ===== FEATURED CLINICAL UPDATE ===== -->
     <section class="section">
       <div class="container">
-        <article class="article-featured reveal" id="stent-infection">
-          <div class="article-featured__masthead">
-            <span class="article-featured__kicker">Clinical Case Milestone</span>
-            <p class="article-featured__headline">Intracoronary Stent Extraction &amp; Stent Infection Care</p>
-            <span class="article-featured__source">Dr. C.R. Madhu Prabhu Doss &bull; Apollo Hospital OMR Press Meet</span>
+        <a href="article.html?slug=76-year-old-gets-infected-stent-removed-from-heart" class="article-featured article-card--featured-link reveal" id="stent-infection">
+          <div class="article-featured__photo">
+            <img src="assets/images/article-stent-removal.jpg" alt="Doctors press briefing on infected cardiac stent removal in a 76-year-old patient" width="960" height="357" decoding="async" />
+            <div class="article-featured__photo-caption">
+              <span class="article-featured__kicker">Clinical Case Milestone</span>
+              <span class="article-featured__source">Dr. C.R. Madhu Prabhu Doss &bull; Apollo Hospital OMR Press Meet</span>
+            </div>
           </div>
           <div class="article-featured__body">
             <div class="article-card__meta">
-              <span class="article-card__tag">Clinical Case Update</span>
-              <span>Interventional Cardiology</span>
+              <span class="article-card__tag">Featured Press Report</span>
+              <span class="article-featured__date">1 August 2024</span>
             </div>
-            <h2 class="section-title" style="font-size: clamp(1.5rem, 2.5vw, 2rem);">Complex Intracoronary Stent Extraction &amp; Treating Stent Infections</h2>
+            <h2 class="section-title" style="font-size: clamp(1.5rem, 2.5vw, 2rem);">76-year-old gets infected stent removed from heart</h2>
             <p class="about__text" style="margin-bottom: var(--space-5);">
-              Highlights from Dr. C.R. Madhu Prabhu Doss's clinical update and press meet on managing rare cardiac stent infections, including complex intracoronary stent extraction surgery performed in a 76-year-old heart patient at Apollo Hospital on OMR.
+              Experiencing fever for nearly three days after undergoing an angioplasty and stenting procedure seemed abnormal to 76-year-old businessman Mohamed Salim and his family. Two months after complex open-heart surgery, doctors at Apollo Hospitals OMR announced his successful recovery following infected stent removal.
             </p>
-            <details class="article-expand" open>
-              <summary class="article-card__read">
-                Read Key Clinical Takeaways
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-              </summary>
-              <div class="article-expand__content">
-                <p>Cardiac stent infections are uncommon but serious complications following coronary interventions. Early recognition of persistent symptoms, accurate imaging, and specialized interventional planning are critical to safe management.</p>
-                <p>If you have undergone coronary stenting and experience unexplained fever or recurring cardiac symptoms, consult your cardiologist promptly for evaluation.</p>
-              </div>
-            </details>
+            <span class="article-card__read">
+              Read Full Article
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </span>
           </div>
-        </article>
+        </a>
+
+        <!-- ===== CATEGORY FILTER TOOLBAR ===== -->
+        <div class="articles-toolbar" id="articlesToolbar">
+          <div class="articles-filter-group" role="group" aria-label="Filter articles by category">
+            <button type="button" class="articles-filter-btn is-active" data-article-filter="all">All Articles (14)</button>
+            <button type="button" class="articles-filter-btn" data-article-filter="press">Press Coverage (8)</button>
+            <button type="button" class="articles-filter-btn" data-article-filter="regional">Tamil / Hindi / Telugu (5)</button>
+            <button type="button" class="articles-filter-btn" data-article-filter="guide">Patient Heart Guides (6)</button>
+          </div>
+          <span class="articles-count-label" id="articlesCountLabel">Showing 14 articles</span>
+        </div>
 
         <!-- ===== ARTICLE GRID ===== -->
-        <div class="articles__grid stagger" style="margin-top: var(--space-12);">
+        <div class="articles__grid stagger" id="articlesCatalogGrid">
 
-          <!-- Card 1 -->
-          <article class="article-card" id="elderly-stent">
+          <!-- Live Press #1 -->
+          <a href="article.html?slug=76-year-old-gets-infected-stent-removed-from-heart" class="article-card" data-category="press" data-lang="en">
+            <div class="article-card__image article-card__image--press">
+              <img src="assets/images/article-stent-removal.jpg" alt="Medical team press briefing on infected cardiac stent removal in a 76-year-old patient" width="960" height="357" decoding="async" />
+            </div>
+            <div class="article-card__body">
+              <div class="article-card__meta">
+                <span class="article-card__tag">Press Coverage</span>
+                <span>1 Aug 2024</span>
+              </div>
+              <h3 class="article-card__title">76-year-old gets infected stent removed from heart</h3>
+              <p class="article-card__excerpt">Experiencing fever for nearly three days after undergoing an angioplasty and stenting procedure seemed abnormal to 76-year-old businessman Mohamed Salim.</p>
+              <span class="article-card__read">
+                Read Full Article
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Live Press #2 (The Hindu) -->
+          <a href="article.html?slug=man-treated-for-cardiac-stent-infection" class="article-card" id="man-stent-infection" data-category="press" data-lang="en">
+            <div class="article-card__image article-card__image--press">
+              <img src="assets/images/article-stent-infection.jpg" alt="Doctors addressing press conference on rare cardiac stent infection treatment" width="960" height="422" decoding="async" />
+            </div>
+            <div class="article-card__body">
+              <div class="article-card__meta">
+                <span class="article-card__tag">The Hindu Bureau</span>
+                <span>1 Aug 2024</span>
+              </div>
+              <h3 class="article-card__title">Man treated for cardiac stent infection</h3>
+              <p class="article-card__excerpt">An elderly patient was treated at Apollo Perungudi Hospital&rsquo;s OMR branch for a rare intracoronary infection after heart attack stent placement.</p>
+              <span class="article-card__read">
+                Read Full Article
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Live Press #3 (Tamil) -->
+          <a href="article.html?slug=intracoronary-stent-extraction-tamil" class="article-card" id="tamil-stent-extraction" data-category="press regional" data-lang="ta">
+            <div class="article-card__image article-card__image--press">
+              <img src="assets/images/article-tamil-stent.jpg" alt="Tamil press conference coverage on intracoronary stent extraction surgery" width="570" height="248" decoding="async" />
+            </div>
+            <div class="article-card__body">
+              <div class="article-card__meta">
+                <span class="article-card__tag">Tamil Edition</span>
+                <span>1 Aug 2024</span>
+              </div>
+              <h3 class="article-card__title" lang="ta">இதய நோயாளிக்கு இன்ட்ரா கரோனரி ஸ்டென்ட் பிரித்தெடுக்கும் அறுவை சிகிச்சை</h3>
+              <p class="article-card__excerpt" lang="ta">ஓஎம்ஆரில் உள்ள அப்போலோ மருத்துவமனையில் 76 வயது நோயாளிக்கு இதயத்தில் இன்ட்ரா கரோனரி ஸ்டென்ட் பிரித்தெடுத்த அறுவை சிகிச்சை குறித்த பத்திரிகையாளர் சந்திப்பு.</p>
+              <span class="article-card__read">
+                Read Full Article
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Live Press #4 (Tamil — blog6 — MISSING PREVIOUSLY) -->
+          <a href="article.html?slug=apollo-omr-stent-extraction-tamil" class="article-card" id="apollo-omr-tamil" data-category="press regional" data-lang="ta">
+            <div class="article-card__image article-card__image--press">
+              <img src="assets/images/article-apollo-team.jpg" alt="Medical specialists and patient at Apollo OMR stent extraction press briefing" width="872" height="644" decoding="async" />
+            </div>
+            <div class="article-card__body">
+              <div class="article-card__meta">
+                <span class="article-card__tag">Tamil Special</span>
+                <span>1 Aug 2024</span>
+              </div>
+              <h3 class="article-card__title" lang="ta">அப்போலோ OMR மருத்துவமனை மிகவும் சிக்கலான, இதயத்தில் பொருத்தப்பட்ட உறை குழாயை மிகத்துல்லியமாக பிரித்து எடுத்து சாதனை!</h3>
+              <p class="article-card__excerpt" lang="ta">மிகவும் அரிதான மேலும் அதிக ஆபத்துள்ள நோயாளிக்கு பொருத்தப்பட்டு இருந்த இன்ட்ராகரோனரி உறை குழாயைப் பிரித்தெடுத்து மருத்துவர்கள் சாதனை.</p>
+              <span class="article-card__read">
+                Read Full Article
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Live Press #5 (Hindi — blog5 — MISSING PREVIOUSLY) -->
+          <a href="article.html?slug=hindi-bypass-surgery-life" class="article-card" id="hindi-bypass" data-category="press regional" data-lang="hi">
+            <div class="article-card__image article-card__image--press">
+              <img src="assets/images/article-apollo-team.jpg" alt="Doctors and recovered 76-year-old patient at press briefing in Chennai" width="872" height="644" decoding="async" />
+            </div>
+            <div class="article-card__body">
+              <div class="article-card__meta">
+                <span class="article-card__tag">Hindi Edition</span>
+                <span>1 Aug 2024</span>
+              </div>
+              <h3 class="article-card__title" lang="hi">जोखिम भरी बाईपास सर्जरी से 76 साल के बुजुर्ग को मिली नई जिंदगी</h3>
+              <p class="article-card__excerpt" lang="hi">चेन्नई में ओएमआर स्थित अस्पताल में 76 साल के बुजुर्ग के हृदय में लगा संक्रमित स्टेंट निकालकर जटिल बाईपास सर्जरी कर नया जीवनदान दिया गया।</p>
+              <span class="article-card__read">
+                Read Full Article
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Live Press #6 (Telugu — blog4 — MISSING PREVIOUSLY) -->
+          <a href="article.html?slug=telugu-rare-treatment" class="article-card" id="telugu-treatment" data-category="press regional" data-lang="te">
+            <div class="article-card__image article-card__image--press">
+              <img src="assets/images/article-press-lineup.jpg" alt="Multidisciplinary cardiology team and patient at Chennai press meet" width="960" height="328" decoding="async" />
+            </div>
+            <div class="article-card__body">
+              <div class="article-card__meta">
+                <span class="article-card__tag">Telugu Edition</span>
+                <span>1 Aug 2024</span>
+              </div>
+              <h3 class="article-card__title" lang="te">అపోలో ఆసుపత్రిలో అరుదైన చికిత్స</h3>
+              <p class="article-card__excerpt" lang="te">చెన్నై అపోలో ఓఎంఆర్ హాస్పిటల్ అరుదైన మరియు అధిక-రిస్క్ ఇంట్రాకోరోనరీ స్టెంట్ వెలికితీత ప్రక్రియను విజయవంతంగా నిర్వహించింది.</p>
+              <span class="article-card__read">
+                Read Full Article
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Live Press #7 (Tamil — blog3 — MISSING PREVIOUSLY) -->
+          <a href="article.html?slug=tamil-stent-equipment-saved" class="article-card" id="tamil-stent-saved" data-category="press regional" data-lang="ta">
+            <div class="article-card__image article-card__image--press">
+              <img src="assets/images/article-press-lineup.jpg" alt="Apollo medical team announcing successful bypass and stent extraction" width="960" height="328" decoding="async" />
+            </div>
+            <div class="article-card__body">
+              <div class="article-card__meta">
+                <span class="article-card__tag">Tamil Update</span>
+                <span>1 Aug 2024</span>
+              </div>
+              <h3 class="article-card__title" lang="ta">உயிருக்கு அச்சுறுத்தலான ஸ்டென்ட் உபகரணம்: முதியவரைக் காத்த மருத்துவர்கள்</h3>
+              <p class="article-card__excerpt" lang="ta">இதய நாளத்தில் பொருத்தப்பட்ட ஸ்டென்ட் உபகரணத்தால் தொற்று ஏற்பட்டு ஆபத்தான நிலையில் இருந்த முதியவருக்கு பை-பாஸ் கிராப்ட் மூலம் மருத்துவர்கள் உயிர் காத்தனர்.</p>
+              <span class="article-card__read">
+                Read Full Article
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Live Press #8 (Express News Service — blog1 — MISSING PREVIOUSLY) -->
+          <a href="article.html?slug=complex-stent-extraction-express" class="article-card" id="complex-stent-express" data-category="press" data-lang="en">
+            <div class="article-card__image article-card__image--press">
+              <img src="assets/images/article-stent-removal.jpg" alt="Express News Service photo of Dr. Madhu Prabhu Doss and medical team" width="960" height="357" decoding="async" />
+            </div>
+            <div class="article-card__body">
+              <div class="article-card__meta">
+                <span class="article-card__tag">Express News</span>
+                <span>27 Oct 2023</span>
+              </div>
+              <h3 class="article-card__title">Complex Stent Extraction Performed Successfully</h3>
+              <p class="article-card__excerpt">Express News Service feature on the rare intracoronary stent extraction procedure completed by Apollo OMR specialists including Dr. Madhu Prabhu Doss.</p>
+              <span class="article-card__read">
+                Read Full Article
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Clinical Guide #1 -->
+          <a href="article.html?slug=elderly-stent" class="article-card" id="elderly-stent" data-category="guide" data-lang="en">
             <div class="article-card__cover article-card__cover--navy">
               <span class="article-card__cover-kicker">Case Milestone</span>
               <span class="article-card__cover-topic">Senior Cardiac Interventions</span>
@@ -183,18 +344,16 @@
                 <span>Interventional Care</span>
               </div>
               <h3 class="article-card__title">Advanced Cardiac Interventions in Elderly Patients</h3>
-              <p class="article-card__excerpt">Insights into careful diagnostic planning and procedural safety when treating complex coronary conditions in older adults.</p>
-              <details class="article-expand">
-                <summary class="article-card__read">Read Summary <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
-                <div class="article-expand__content">
-                  <p>Age alone does not rule out advanced cardiovascular treatment. Thorough pre-procedural imaging, risk assessment, and individualized post-operative monitoring support recovery in senior patients.</p>
-                </div>
-              </details>
+              <p class="article-card__excerpt">Insights into careful diagnostic planning, IVUS/OCT imaging, and procedural safety when treating complex coronary conditions in older adults.</p>
+              <span class="article-card__read">
+                Read Full Guide
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
             </div>
-          </article>
+          </a>
 
-          <!-- Card 2 -->
-          <article class="article-card" id="heart-symptoms">
+          <!-- Clinical Guide #2 -->
+          <a href="article.html?slug=heart-symptoms" class="article-card" id="heart-symptoms" data-category="guide" data-lang="en">
             <div class="article-card__cover">
               <span class="article-card__cover-kicker">Patient Education</span>
               <span class="article-card__cover-topic">Early Warning Signs</span>
@@ -205,18 +364,16 @@
                 <span>Symptom Guide</span>
               </div>
               <h3 class="article-card__title">Recognizing Symptoms of Heart Complications</h3>
-              <p class="article-card__excerpt">Understanding common warning signs of cardiovascular stress and when to seek timely specialist cardiac evaluation.</p>
-              <details class="article-expand">
-                <summary class="article-card__read">Read Summary <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
-                <div class="article-expand__content">
-                  <p>Chest discomfort, shortness of breath during routine activity, dizziness, or irregular heartbeats warrant timely clinical review with diagnostic tools such as ECG or 2D ECHO.</p>
-                </div>
-              </details>
+              <p class="article-card__excerpt">Understanding common and subtle warning signs of cardiovascular stress and when to seek prompt specialist cardiac evaluation.</p>
+              <span class="article-card__read">
+                Read Full Guide
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
             </div>
-          </article>
+          </a>
 
-          <!-- Card 3 -->
-          <article class="article-card" id="hypertension-care">
+          <!-- Clinical Guide #3 -->
+          <a href="article.html?slug=hypertension-care" class="article-card" id="hypertension-care" data-category="guide" data-lang="en">
             <div class="article-card__cover article-card__cover--teal">
               <span class="article-card__cover-kicker">Chronic Care</span>
               <span class="article-card__cover-topic">Blood Pressure Control</span>
@@ -228,17 +385,15 @@
               </div>
               <h3 class="article-card__title">Managing High Blood Pressure for Heart Protection</h3>
               <p class="article-card__excerpt">How regular monitoring, prescribed therapy, and daily lifestyle adjustments help maintain healthy blood pressure levels.</p>
-              <details class="article-expand">
-                <summary class="article-card__read">Read Summary <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
-                <div class="article-expand__content">
-                  <p>Because elevated blood pressure often has no obvious symptoms, routine check-ups and adherence to physician-guided care plans are vital for reducing long-term cardiovascular risk.</p>
-                </div>
-              </details>
+              <span class="article-card__read">
+                Read Full Guide
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
             </div>
-          </article>
+          </a>
 
-          <!-- Card 4 -->
-          <article class="article-card" id="diabetes-care">
+          <!-- Clinical Guide #4 -->
+          <a href="article.html?slug=diabetes-care" class="article-card" id="diabetes-care" data-category="guide" data-lang="en">
             <div class="article-card__cover">
               <span class="article-card__cover-kicker">Chronic Care</span>
               <span class="article-card__cover-topic">Metabolic &amp; Heart Health</span>
@@ -249,18 +404,16 @@
                 <span>Glycemic Tracking</span>
               </div>
               <h3 class="article-card__title">Controlling Diabetes &amp; Protecting Your Heart</h3>
-              <p class="article-card__excerpt">Understanding the link between blood sugar management, lipid balance, and preventive cardiac screening.</p>
-              <details class="article-expand">
-                <summary class="article-card__read">Read Summary <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
-                <div class="article-expand__content">
-                  <p>Structured diabetic care combines tailored medication, blood glucose tracking, nutrition education, and periodic cardiac and kidney profile screenings.</p>
-                </div>
-              </details>
+              <p class="article-card__excerpt">Understanding the link between blood sugar management, lipid balance, kidney protection, and preventive cardiac screening.</p>
+              <span class="article-card__read">
+                Read Full Guide
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
             </div>
-          </article>
+          </a>
 
-          <!-- Card 5 -->
-          <article class="article-card" id="heart-lifestyle">
+          <!-- Clinical Guide #5 -->
+          <a href="article.html?slug=heart-lifestyle" class="article-card" id="heart-lifestyle" data-category="guide" data-lang="en">
             <div class="article-card__cover article-card__cover--teal">
               <span class="article-card__cover-kicker">Wellness Guide</span>
               <span class="article-card__cover-topic">Nutrition &amp; Exercise</span>
@@ -272,17 +425,15 @@
               </div>
               <h3 class="article-card__title">Heart-Healthy Nutrition &amp; Exercise Habits</h3>
               <p class="article-card__excerpt">Practical everyday guidance on balanced meals, regular physical activity, and minimizing coronary risk factors.</p>
-              <details class="article-expand">
-                <summary class="article-card__read">Read Summary <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
-                <div class="article-expand__content">
-                  <p>Consistent moderate activity, balanced nutrition, smoking avoidance, and stress management form the foundation of preventive heart care alongside physician guidance.</p>
-                </div>
-              </details>
+              <span class="article-card__read">
+                Read Full Guide
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
             </div>
-          </article>
+          </a>
 
-          <!-- Card 6 -->
-          <article class="article-card" id="preventive-screening">
+          <!-- Clinical Guide #6 -->
+          <a href="article.html?slug=preventive-screening" class="article-card" id="preventive-screening" data-category="guide" data-lang="en">
             <div class="article-card__cover article-card__cover--navy">
               <span class="article-card__cover-kicker">Diagnostics</span>
               <span class="article-card__cover-topic">Health Screening Value</span>
@@ -294,19 +445,59 @@
               </div>
               <h3 class="article-card__title">Why Preventive Health Check-Ups Matter</h3>
               <p class="article-card__excerpt">How periodic ECG, 2D Echo, and blood profile evaluations detect silent cardiovascular and metabolic changes early.</p>
-              <details class="article-expand">
-                <summary class="article-card__read">Read Summary <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
-                <div class="article-expand__content">
-                  <p>Routine screenings evaluate lipid levels, blood sugar, thyroid, liver, and kidney markers alongside heart imaging so specialists can intervene early.</p>
-                </div>
-              </details>
+              <span class="article-card__read">
+                Read Full Guide
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
             </div>
-          </article>
+          </a>
 
         </div>
 
-        <div class="notice-banner reveal" style="margin-top: var(--space-10);">
-          <strong>Editorial Note:</strong> Full original article texts, publication dates, and regional-language editions from <a href="https://newvenusclinic.com/articles/" target="_blank" rel="noopener noreferrer" style="color: var(--color-primary-dark); text-decoration: underline;">newvenusclinic.com/articles</a> can be linked or embedded verbatim once approved by the clinic.
+        <!-- ===== LIVE RECENT POSTS INDEX ===== -->
+        <div class="recent-posts-band reveal" id="recent-posts">
+          <div class="recent-posts-band__head">
+            <div>
+              <span class="section-label">Archive &amp; Quick Links</span>
+              <h2 class="section-title" style="font-size: var(--font-size-2xl); margin-bottom: 0;">Recent Press Reports</h2>
+            </div>
+            <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">Direct index of all published clinic &amp; hospital news reports</span>
+          </div>
+
+          <div class="recent-posts-list">
+            <a href="article.html?slug=76-year-old-gets-infected-stent-removed-from-heart" class="recent-post-row">
+              <span class="recent-post-row__meta">01 Aug 2024 &bull; English Press</span>
+              <span class="recent-post-row__title">76-year-old gets infected stent removed from heart</span>
+            </a>
+            <a href="article.html?slug=man-treated-for-cardiac-stent-infection" class="recent-post-row">
+              <span class="recent-post-row__meta">01 Aug 2024 &bull; The Hindu Bureau</span>
+              <span class="recent-post-row__title">Man treated for cardiac stent infection</span>
+            </a>
+            <a href="article.html?slug=intracoronary-stent-extraction-tamil" class="recent-post-row">
+              <span class="recent-post-row__meta">01 Aug 2024 &bull; Tamil Edition</span>
+              <span class="recent-post-row__title" lang="ta">இதய நோயாளிக்கு இன்ட்ரா கரோனரி ஸ்டென்ட் பிரித்தெடுக்கும் அறுவை சிகிச்சை</span>
+            </a>
+            <a href="article.html?slug=apollo-omr-stent-extraction-tamil" class="recent-post-row">
+              <span class="recent-post-row__meta">01 Aug 2024 &bull; Tamil Special</span>
+              <span class="recent-post-row__title" lang="ta">அப்போலோ OMR மருத்துவமனை மிகவும் சிக்கலான, இதயத்தில் பொருத்தப்பட்ட உறை குழாயை மிகத்துல்லியமாக பிரித்து எடுத்து சாதனை!</span>
+            </a>
+            <a href="article.html?slug=hindi-bypass-surgery-life" class="recent-post-row">
+              <span class="recent-post-row__meta">01 Aug 2024 &bull; Hindi Edition</span>
+              <span class="recent-post-row__title" lang="hi">जोखिम भरी बाईपास सर्जरी से 76 साल के बुजुर्ग को मिली नई जिंदगी</span>
+            </a>
+            <a href="article.html?slug=telugu-rare-treatment" class="recent-post-row">
+              <span class="recent-post-row__meta">01 Aug 2024 &bull; Telugu Edition</span>
+              <span class="recent-post-row__title" lang="te">అపోలో ఆసుపత్రిలో అరుదైన చికిత్స</span>
+            </a>
+            <a href="article.html?slug=tamil-stent-equipment-saved" class="recent-post-row">
+              <span class="recent-post-row__meta">01 Aug 2024 &bull; Tamil Update</span>
+              <span class="recent-post-row__title" lang="ta">உயிருக்கு அச்சுறுத்தலான ஸ்டென்ட் உபகரணம்: முதியவரைக் காத்த மருத்துவர்கள்</span>
+            </a>
+            <a href="article.html?slug=complex-stent-extraction-express" class="recent-post-row">
+              <span class="recent-post-row__meta">27 Oct 2023 &bull; Express News Service</span>
+              <span class="recent-post-row__title">Complex Stent Extraction Performed Successfully</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -389,7 +580,7 @@
         <div>
           <h4 class="footer__heading">Contact</h4>
           <div class="footer__contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>200, Sri Subiksham Flats, Chitlapakkam Main Road, Ganesh Nagar, Selaiyur, Chennai — 600 073</span></div>
-          <div class="footer__contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span><a href="tel:+917708317826">+91 7708317826</a><br/><a href="tel:+917010315857">+91 7010315857</a></span></div>
+          <div class="footer__contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span><a href="tel:+917708317826">+91 77083 17826</a><br/><a href="tel:+917010315857">+91 70103 15857</a></span></div>
           <div class="footer__contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span><a href="mailto:newvenusclinic2021@gmail.com">newvenusclinic2021@gmail.com</a></span></div>
           <div class="footer__contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Morning: 10 AM – 12:30 PM &amp; Evening: 6 PM – 9 PM</span></div>
         </div>
@@ -411,6 +602,7 @@
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 
+  <script src="js/lenis.min.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
