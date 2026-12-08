@@ -1,3 +1,15 @@
+# Dependencies & Environment
+node_modules/
+.env
+.env.local
+.env.*.local
+
+# Build & Verification Outputs
+dist/
+build/
+coverage/
+.cache/
+
 # OS & editor files
 .DS_Store
 Thumbs.db

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+{{SEO_HEAD}}
+{{HEAD_ASSETS}}
+</head>
+<body>
+{{HEADER}}
+
+{{MOBILE_NAV}}
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="section-label u-text-primary">Privacy Controls</span>
+        <h1 class="page-header__title">Cookie Policy</h1>
+        <p class="page-header__subtitle">Details on essential browser storage and how analytics cookies remain blocked until you choose to accept.</p>
+        <div class="page-header__breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Cookie Policy</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="legal-doc reveal">
+          <div class="legal-review-banner" role="note">
+            <strong>Client Legal Review Template:</strong> Review and finalize with client sign-off once live analytics / advertising tag selections are confirmed.
+          </div>
+
+          <h2>1. What Cookies &amp; Storage We Use</h2>
+          <ul>
+            <li><strong>Strictly Necessary / Preferences (`nvc_cookie_consent`):</strong> Stores whether you accepted, rejected, or customized optional cookie categories so we remember your preference on return visits.</li>
+            <li><strong>Optional Analytics Cookies (Consent-Gated):</strong> When enabled by client configuration and accepted by you, aggregate analytics help us understand which health guides and appointment pages patients find most helpful. No analytics script loads unless you grant consent.</li>
+            <li><strong>Embedded Services (`contact.html` Google Map):</strong> Third-party map embeds are lazy-loaded only on the Contact Us page.</li>
+          </ul>
+
+          <h2>2. Manage Your Cookie Preferences</h2>
+          <p>
+            You can review or change your cookie consent preference at any time without affecting access to clinic doctor information, phone numbers, or appointment booking.
+          </p>
+          <p>
+            <button type="button" class="btn btn--primary" data-cookie-settings>Update Cookie Preferences</button>
+          </p>
+
+          <h2>3. Contact Us</h2>
+          <p>
+            For questions regarding cookies or data preferences, email <a href="{{EMAIL_HREF}}">{{EMAIL_ADDRESS}}</a> or view our <a href="privacy-policy.html">Privacy Policy</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+{{FOOTER}}

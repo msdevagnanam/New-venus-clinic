@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /wp-admin/
+Disallow: /cgi-bin/
+Disallow: /404.html
+
+Sitemap: https://newvenusclinic.com/sitemap.xml

@@ -1,0 +1,309 @@
+/* Allow grid children with long select/code/text content to shrink within mobile tracks */
+.hero__grid > *,
+.about__grid > *,
+.services__grid > *,
+.doctors__grid > *,
+.packages__grid > *,
+.articles__grid > *,
+.contact__grid > *,
+.service-detail__grid > *,
+.article-featured > *,
+.breakdown-grid > *,
+.footer__grid > * {
+  min-width: 0;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* Ensure detailed doctor cards keep horizontal split on desktop */
+.doctor-card.doctor-card--detailed {
+  display: grid;
+  grid-template-columns: 185px 1fr;
+}
+
+@media (max-width: 640px) {
+  .doctor-card.doctor-card--detailed {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__form {
+    padding: var(--space-6);
+  }
+
+  .service-detail__visual {
+    padding: var(--space-6);
+  }
+
+  .page-header {
+    padding: 96px 0 var(--space-8);
+  }
+}
+
+/* ==========================================================================
+   25. TABLET & MOBILE NAVBAR, DRAWER & SITEWIDE RESPONSIVE OVERFLOW FIXES
+   ========================================================================== */
+
+/* Prevent decorative backgrounds & long contact links from widening mobile/tablet containers */
+.footer {
+  overflow-x: clip;
+}
+
+.footer__contact-item,
+.footer__contact-item > span,
+.footer__contact-item a,
+.contact__info-card,
+.contact__info-card > div,
+.contact__info-text,
+.contact__info-text a,
+.clinic-card__item,
+.clinic-card__item > div {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.doctor-card__body {
+  min-width: 0;
+}
+
+.doctor-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+@media (max-width: 1120px) {
+  .doctors__grid--directory {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tablet & Mobile Navbar Alignment + Overflow Guards */
+@media (max-width: 1024px) {
+  .header__inner {
+    height: 74px;
+    gap: var(--space-3);
+  }
+
+  .header__logo {
+    margin-right: auto;
+    flex-shrink: 0;
+  }
+
+  .header__actions {
+    margin-left: auto;
+    margin-right: var(--space-2);
+    gap: var(--space-3);
+    flex-shrink: 0;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-shrink: 0;
+    margin-left: var(--space-1);
+  }
+
+  /* Avoid pre-reveal horizontal transform inflating container scrollWidth before scroll */
+  .reveal-left,
+  .reveal-right {
+    transform: translateY(24px);
+  }
+
+  /* Keep decorative blurs inside section bounds on tablet/mobile */
+  .hero__decor--1,
+  .hero__decor--2,
+  .packages::before,
+  .cta-banner::before,
+  .cta-banner::after {
+    max-width: 100%;
+  }
+
+  .hero__badge {
+    margin-inline: auto;
+  }
+
+  .hero__opd-strip {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero__actions {
+    justify-content: center;
+  }
+
+  .page-header {
+    padding: 112px 0 var(--space-12);
+  }
+}
+
+/* Tablet Navbar shows phone + Book Appointment + Menu toggle cleanly */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .header__phone {
+    display: flex;
+    align-items: center;
+    font-size: var(--font-size-xs);
+  }
+}
+
+@media (max-width: 767px) {
+  .header__phone,
+  .header__actions {
+    display: none;
+  }
+}
+
+/* Tablet Slide-Over Sheet Presentation */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .mobile-nav {
+    inset: 0 0 0 auto;
+    width: min(440px, 86vw);
+    padding: 96px var(--space-8) var(--space-8);
+    border-left: 1px solid var(--color-border-light);
+    box-shadow: -18px 0 48px rgba(7, 20, 71, 0.14);
+  }
+}
+
+/* Collapsing multi-column internal layouts at narrower tablet widths */
+@media (max-width: 960px) {
+  .service-detail__grid,
+  .contact__grid,
+  .article-featured,
+  .breakdown-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+}
+
+/* Mobile refinements (<= 640px) */
+@media (max-width: 640px) {
+  .header__inner {
+    height: 66px;
+    gap: var(--space-3);
+  }
+
+  .header__logo img {
+    height: 28px;
+    width: auto;
+  }
+
+  .menu-toggle {
+    margin-left: auto;
+  }
+
+  .hero__decor--1,
+  .hero__decor--2,
+  .packages::before,
+  .cta-banner::before,
+  .cta-banner::after {
+    display: none;
+  }
+
+  .hero__badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-size: 0.72rem;
+    line-height: 1.35;
+    padding: 0.45rem 0.85rem;
+    gap: 0.45rem;
+    max-width: 100%;
+  }
+
+  .hero__badge-dot {
+    flex-shrink: 0;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero__opd-strip {
+    width: 100%;
+    justify-content: center;
+    padding: var(--space-3);
+    font-size: var(--font-size-xs);
+  }
+
+  .about__features {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .cta-banner__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cta-banner__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .doctor-card__monogram-panel {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .doctor-card__body {
+    padding: var(--space-5);
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .footer__brand {
+    max-width: 100%;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+    text-align: left;
+  }
+
+  .whatsapp-float {
+    width: 48px;
+    height: 48px;
+    bottom: 16px;
+    right: 16px;
+  }
+}
+
+/* Extra-narrow phone polish (320px–374px) */
+@media (max-width: 374px) {
+  .header__logo img {
+    height: 25px;
+  }
+}
+
+/* ==========================================================================
+   26. DRAWER HEADER, BACKDROP & SECTION SCROLLWIDTH NORMALIZATION
+   ========================================================================== */
+
+/* Use vertical pre-reveal motion sitewide so containers never inflate scrollWidth before scroll */
+.reveal-left,
+.reveal-right {
+  transform: translateY(24px);
+}
+
+/* Clip ambient decorative blurs & pseudo-elements inside sections without sticky children */
+.hero,
+.packages,
+.cta-banner {
+  overflow: hidden;
+}

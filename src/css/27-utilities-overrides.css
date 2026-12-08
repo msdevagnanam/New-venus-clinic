@@ -1,0 +1,206 @@
+/* ==========================================================================
+   27. UTILITY CLASSES & OVERRIDES (Extracted from inline HTML/JS styles)
+   ========================================================================== */
+
+.u-w-full {
+  width: 100%;
+}
+
+.u-text-center {
+  text-align: center;
+}
+
+.u-btn-block {
+  width: 100%;
+  text-align: center;
+}
+
+.u-mt-0 {
+  margin-top: 0;
+}
+
+.u-mb-4 {
+  margin-bottom: var(--space-4);
+}
+
+.u-mb-5 {
+  margin-bottom: var(--space-5);
+}
+
+.u-mb-6 {
+  margin-bottom: var(--space-6);
+}
+
+.u-mb-8 {
+  margin-bottom: var(--space-8);
+}
+
+.u-mx-auto {
+  margin-inline: auto;
+}
+
+.u-center-mt-10 {
+  text-align: center;
+  margin-top: var(--space-10);
+}
+
+.u-center-mb-10 {
+  text-align: center;
+  margin-bottom: var(--space-10);
+}
+
+.u-center-mb-12 {
+  text-align: center;
+  margin-bottom: var(--space-12);
+}
+
+.u-center-720-mb-12 {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto var(--space-12);
+}
+
+.u-container-780 {
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+.section.u-bg-alt,
+.u-bg-alt {
+  background: var(--color-bg-alt);
+}
+
+.u-bg-primary-tint {
+  background: rgba(9, 211, 188, 0.15);
+}
+
+.section-label.u-text-primary,
+.u-text-primary {
+  color: var(--color-primary);
+}
+
+.u-link-primary {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.u-link-primary-dark {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.u-newsletter-link {
+  text-decoration: underline;
+  color: var(--color-navy);
+  font-weight: 600;
+}
+
+.section-title.u-title-2xl,
+.u-title-2xl {
+  font-size: var(--font-size-2xl);
+}
+
+.section-title.u-title-2xl-flush,
+.u-title-2xl-flush {
+  font-size: var(--font-size-2xl);
+  margin-bottom: 0;
+}
+
+.section-title.u-title-clamp,
+.u-title-clamp {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.u-text-sm-muted {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.u-flex-wrap-gap-3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.u-flex-wrap-gap-4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.u-flex-wrap-gap-4-mt-6 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.u-stack-gap-3 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.u-flex-1-center {
+  flex: 1;
+  text-align: center;
+}
+
+.btn--outline.u-btn-outline-light {
+  color: var(--color-white);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.article-sidebar-card.u-sidebar-card-navy {
+  background: var(--color-navy);
+  color: var(--color-white);
+  border-color: transparent;
+}
+
+.article-sidebar-card__title.u-sidebar-title-light {
+  color: var(--color-white);
+  border-bottom-color: rgba(255, 255, 255, 0.16);
+}
+
+.u-sidebar-desc-light {
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.6;
+  margin-bottom: var(--space-5);
+}
+
+.notice-banner.u-notice-glass {
+  margin-top: var(--space-8);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.u-hero-badge-title {
+  display: block;
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 4px;
+}
+
+.u-hero-badge-sub {
+  display: block;
+  font-size: var(--font-size-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.u-obj-pos-top-22 {
+  object-position: center 22%;
+}
+
+.article-card__cover.u-article-cover-hero {
+  min-height: 210px;
+  border-radius: 0;
+}
+
+.article-card__cover-topic.u-article-cover-topic {
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+}

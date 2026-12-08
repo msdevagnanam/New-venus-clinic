@@ -1,0 +1,10 @@
+@media (max-width: 640px) {
+  .article-reader__main,
+  .recent-posts-band {
+    padding: var(--space-5);
+  }
+
+  .articles-filter-btn {
+    white-space: normal;
+  }
+}

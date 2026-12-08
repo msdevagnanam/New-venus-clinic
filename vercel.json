@@ -1,0 +1,59 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; frame-src https://www.google.com https://maps.google.com https://www.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/(css|js)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, must-revalidate" }]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.newvenusclinic.com" }],
+      "destination": "https://newvenusclinic.com/:path*",
+      "permanent": true
+    },
+    { "source": "/about-us/?", "destination": "/about.html", "permanent": true },
+    { "source": "/services/?", "destination": "/services.html", "permanent": true },
+    { "source": "/doctors/?", "destination": "/doctors.html", "permanent": true },
+    { "source": "/articles/?", "destination": "/articles.html", "permanent": true },
+    { "source": "/appointments/?", "destination": "/appointments.html", "permanent": true },
+    { "source": "/wpbc-booking/?", "destination": "/appointments.html", "permanent": true },
+    { "source": "/contact-us/?", "destination": "/contact.html", "permanent": true },
+    { "source": "/dr-c-r-madhu-prabhu-doss/?", "destination": "/dr-c-r-madhu-prabhu-doss.html", "permanent": true },
+    { "source": "/dr-shanmuga-ashok/?", "destination": "/dr-shanmuga-ashok.html", "permanent": true },
+    { "source": "/dr-madhavan/?", "destination": "/dr-madhavan.html", "permanent": true },
+    { "source": "/dr-vadhana/?", "destination": "/dr-vadhana.html", "permanent": true },
+    {
+      "source": "/76-year-old-gets-infected-stent-removed-from-heart/?",
+      "destination": "/article.html?slug=76-year-old-gets-infected-stent-removed-from-heart",
+      "permanent": true
+    },
+    { "source": "/blog1/?", "destination": "/article.html?slug=complex-stent-extraction-express", "permanent": true },
+    { "source": "/blog2/?", "destination": "/article.html?slug=intracoronary-stent-extraction-tamil", "permanent": true },
+    { "source": "/blog3/?", "destination": "/article.html?slug=tamil-stent-equipment-saved", "permanent": true },
+    { "source": "/blog4/?", "destination": "/article.html?slug=telugu-rare-treatment", "permanent": true },
+    { "source": "/blog5/?", "destination": "/article.html?slug=hindi-bypass-surgery-life", "permanent": true },
+    { "source": "/blog6/?", "destination": "/article.html?slug=apollo-omr-stent-extraction-tamil", "permanent": true },
+    { "source": "/blog8/?", "destination": "/article.html?slug=man-treated-for-cardiac-stent-infection", "permanent": true }
+  ]
+}

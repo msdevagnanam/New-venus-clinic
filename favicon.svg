@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="New Venus Clinic">
+  <rect x="21" y="2" width="22" height="30" rx="2" fill="#09D3BC"/>
+  <rect x="32" y="21" width="30" height="22" rx="2" fill="#09D3BC"/>
+  <rect x="2" y="21" width="30" height="22" rx="2" fill="#071447"/>
+  <rect x="21" y="32" width="22" height="30" rx="2" fill="#071447"/>
+  <path fill="#FFFFFF" d="M32 48.5C30.8 47.4 17.5 37.8 17.5 27.6c0-4.9 3.8-8.8 8.5-8.8 2.8 0 5.1 1.4 6 3.1.9-1.7 3.2-3.1 6-3.1 4.7 0 8.5 3.9 8.5 8.8 0 10.2-13.3 19.8-14.5 20.9z"/>
+  <polyline fill="none" stroke="#071447" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" points="16.5,33 23.5,33 26.2,29.2 29,36.8 31.4,31.5"/>
+  <polyline fill="none" stroke="#09D3BC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" points="31.4,31.5 33.4,26.8 36.2,33 47.5,33"/>
+</svg>

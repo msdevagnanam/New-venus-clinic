@@ -1,0 +1,302 @@
+.service-card__icon--navy {
+  background: rgba(7, 20, 71, 0.06);
+  color: var(--color-navy);
+}
+
+.service-card:hover .service-card__icon--primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.service-card:hover .service-card__icon--navy {
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+
+.service-card__title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-navy);
+  margin-bottom: var(--space-3);
+}
+
+.service-card__desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--space-6);
+  flex-grow: 1;
+}
+
+.service-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  transition: gap var(--transition-fast);
+}
+
+.service-card__link:hover {
+  gap: var(--space-3);
+}
+
+.service-card__link svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Featured service (wider card) */
+.service-card--featured {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+  padding: var(--space-10);
+  background: var(--color-navy);
+}
+
+.service-card--featured .service-card__title {
+  color: var(--color-white);
+}
+
+.service-card--featured .service-card__desc {
+  color: var(--color-text-on-dark-muted);
+}
+
+.service-card--featured .service-card__link {
+  color: var(--color-primary);
+}
+
+/* ==========================================================================
+   10. DOCTORS SECTION
+   ========================================================================== */
+.doctors {
+  background: var(--color-bg);
+}
+
+.doctors__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: var(--space-12);
+}
+
+.doctors__header-content {
+  max-width: 600px;
+}
+
+.doctors__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-6);
+}
+
+.doctor-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border-light);
+  transition: all var(--transition-base);
+  position: relative;
+}
+
+.doctor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: transparent;
+}
+
+.doctor-card__image {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(135deg, var(--color-bg-alt) 0%, var(--color-primary-light) 100%);
+}
+
+.doctor-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.doctor-card:hover .doctor-card__image img {
+  transform: scale(1.05);
+}
+
+.doctor-card__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  color: var(--color-primary);
+  opacity: 0.3;
+}
+
+.doctor-card__info {
+  padding: var(--space-6);
+}
+
+.doctor-card__specialty {
+  display: inline-block;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+  margin-bottom: var(--space-2);
+}
+
+.doctor-card__name {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-navy);
+  margin-bottom: var(--space-1);
+}
+
+.doctor-card__quals {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+.doctor-card__timing {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border-light);
+}
+
+.doctor-card__timing svg {
+  width: 14px;
+  height: 14px;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.doctor-card__actions {
+  display: flex;
+  gap: var(--space-2);
+  padding: 0 var(--space-6) var(--space-6);
+}
+
+.doctor-card__actions .btn {
+  flex: 1;
+  font-size: var(--font-size-xs);
+  padding: var(--space-2) var(--space-4);
+}
+
+/* ==========================================================================
+   11. HEALTH PACKAGES
+   ========================================================================== */
+.packages {
+  background: var(--color-navy);
+  color: var(--color-white);
+  position: relative;
+  overflow: hidden;
+}
+
+.packages::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: rgba(9, 211, 188, 0.06);
+  pointer-events: none;
+}
+
+.packages__header {
+  text-align: center;
+  margin-bottom: var(--space-12);
+}
+
+.packages__header .section-title {
+  color: var(--color-white);
+}
+
+.packages__header .section-subtitle {
+  color: var(--color-text-on-dark-muted);
+  margin-inline: auto;
+}
+
+.packages__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.package-card {
+  background: rgba(13, 31, 90, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-xl);
+  padding: var(--space-10);
+  transition:
+    transform var(--transition-base),
+    border-color var(--transition-base),
+    background-color var(--transition-base),
+    box-shadow var(--transition-base);
+  position: relative;
+}
+
+.package-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(9, 211, 188, 0.3);
+  transform: translateY(-6px);
+}
+
+.package-card--featured {
+  border-color: var(--color-primary);
+  background: rgba(9, 211, 188, 0.08);
+}
+
+.package-card__badge {
+  position: absolute;
+  top: -12px;
+  right: var(--space-6);
+  background: var(--color-primary);
+  color: var(--color-navy);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  padding: var(--space-1) var(--space-4);
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+.package-card__name {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+  margin-bottom: var(--space-2);
+}
+
+.package-card__subtitle {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-on-dark-muted);
+  margin-bottom: var(--space-8);
+}
+
+.package-card__list {
+  margin-bottom: var(--space-8);
+}
+
+.package-card__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}

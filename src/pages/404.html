@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+{{SEO_HEAD}}
+{{HEAD_ASSETS}}
+</head>
+<body>
+{{HEADER}}
+
+{{MOBILE_NAV}}
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="section-label u-text-primary">Error 404</span>
+        <h1 class="page-header__title">Page Not Found</h1>
+        <p class="page-header__subtitle">The link you followed may have moved or been updated as part of our clinic website upgrade.</p>
+        <div class="page-header__breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>404</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="error-page-card reveal">
+          <span class="error-page-card__code" aria-hidden="true">404</span>
+          <h2 class="section-title u-title-2xl">Explore New Venus Clinic Care Pages</h2>
+          <p class="about__text u-mx-auto u-container-780 u-mb-8">
+            You can return to our homepage, browse specialist doctor profiles, check Master Health Check-Up packages, or request an OPD consultation directly below.
+          </p>
+          <div class="error-page-card__actions">
+            <a href="index.html" class="btn btn--primary btn--lg">Back to Home</a>
+            <a href="doctors.html" class="btn btn--outline btn--lg">Our Doctors</a>
+            <a href="services.html" class="btn btn--outline btn--lg">Medical Services</a>
+            <a href="appointments.html" class="btn btn--navy btn--lg">Book Appointment</a>
+          </div>
+          <p class="error-page-card__help">
+            Need immediate OPD desk assistance? Call <a href="{{PHONE_PRIMARY_HREF}}">{{PHONE_PRIMARY_DISPLAY}}</a> or <a href="contact.html">Contact Us</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+{{FOOTER}}

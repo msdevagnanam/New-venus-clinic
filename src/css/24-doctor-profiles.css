@@ -1,0 +1,295 @@
+.doctor-timeline__degree {
+  display: block;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-navy);
+  font-size: var(--font-size-base);
+}
+
+.doctor-timeline__inst {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+/* Specialized Procedures Grid */
+.doctor-specialties__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+  align-items: stretch;
+}
+
+.doctor-specialties__grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.doctor-specialty-card {
+  position: relative;
+  overflow: clip;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  box-shadow: var(--shadow-sm);
+  transition:
+    border-color 0.28s ease,
+    transform 0.28s var(--ease-smooth-glide),
+    box-shadow 0.28s ease;
+}
+
+.doctor-specialty-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  pointer-events: none;
+}
+
+.doctor-specialty-card:hover {
+  border-color: rgba(9, 211, 188, 0.58);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.doctor-specialty-card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.doctor-specialty-card__icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.doctor-specialty-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.doctor-specialty-card__title {
+  font-size: var(--font-size-lg);
+  color: var(--color-navy);
+  line-height: 1.3;
+}
+
+.doctor-specialty-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.doctor-specialty-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+}
+
+.doctor-specialty-list li strong {
+  color: var(--color-navy);
+  font-weight: var(--font-weight-semibold);
+}
+
+.doctor-specialty-list li svg {
+  width: 17px;
+  height: 17px;
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* Other Specialists Strip */
+.other-doctors__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.other-doctor-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-4);
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s var(--ease-smooth-glide),
+    box-shadow 0.25s ease;
+}
+
+.other-doctor-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.other-doctor-card__role {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+  color: var(--color-primary);
+  display: block;
+  margin-bottom: var(--space-1);
+}
+
+.other-doctor-card__name {
+  font-size: var(--font-size-lg);
+  color: var(--color-navy);
+  margin-bottom: var(--space-1);
+}
+
+.other-doctor-card__meta {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.other-doctor-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-navy);
+}
+
+.other-doctor-card:hover .other-doctor-card__link {
+  color: var(--color-primary-dark);
+}
+
+@media (max-width: 1024px) {
+  .doctor-schedule-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .doctor-specialties__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .other-doctors__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .doctor-profile__grid,
+  .doctor-credentials__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-specialties__grid--2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .doctor-schedule-grid,
+  .doctor-profile__highlights,
+  .doctor-specialties__grid,
+  .other-doctors__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-credential-card,
+  .doctor-specialty-card {
+    padding: var(--space-6);
+  }
+
+  .doctor-profile__cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .doctor-profile__cta-row .btn,
+  .cta-banner__actions .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.3;
+  }
+}
+
+/* ==========================================================================
+   38. CLICKABLE ARTICLE CARDS, FILTER TOOLBAR & FULL ARTICLE READER
+   ========================================================================== */
+a.article-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.article-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+.article-card__read {
+  margin-top: auto;
+  color: var(--color-primary);
+}
+
+.article-card--featured-link {
+  text-decoration: none;
+  color: inherit;
+  transition:
+    transform 0.3s var(--ease-smooth-glide),
+    box-shadow 0.3s var(--ease-smooth-glide),
+    border-color 0.25s ease;
+}
+
+.article-card--featured-link:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(9, 211, 188, 0.55);
+}
+
+.article-featured__date {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+}
+
+/* Articles Toolbar & Filters */
+.articles-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+  margin-bottom: var(--space-8);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.articles-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

@@ -1,0 +1,337 @@
+@media (max-width: 640px) {
+  .about__clinic-panel--photo .about__clinic-meta {
+    padding: var(--space-5);
+  }
+
+  .availability-card {
+    padding: var(--space-6);
+  }
+
+  .why-choose__cards,
+  .testimonials__grid--four {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-card__media--detailed {
+    height: 260px;
+  }
+
+  .newsletter-band__inner {
+    padding: var(--space-6);
+  }
+
+  .newsletter-band__input-row {
+    flex-direction: column;
+  }
+}
+
+/* ==========================================================================
+   33. LENIS SMOOTH SCROLL MODEL & ENHANCED CSS SCROLL ANIMATIONS
+   ========================================================================== */
+
+:root {
+  --scroll-progress: 0;
+  --scroll-y: 0;
+  --scroll-velocity: 0;
+  --hero-parallax-y: 0px;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth-glide: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Official Lenis Smooth Scroll Model Rules (active on desktop; mobile/iOS keeps native touch scroll) */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+html.lenis,
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* Overflow-safe clipping so parallax scales & ambient orbs never inflate scrollWidth */
+.packages,
+.cta-banner {
+  overflow: hidden;
+}
+
+.hero.hero--banner,
+.about__photo-frame,
+.journey__media,
+.hero__banner-media {
+  overflow: clip;
+}
+
+.header .container {
+  overflow: visible;
+}
+
+/* Fixed Viewport Reading Scroll Progress Hairline (isolated composite leaf node, 0 tree recalc) */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2.5px;
+  background: linear-gradient(
+    90deg,
+    var(--color-primary-dark) 0%,
+    var(--color-primary) 60%,
+    #5ef399 100%
+  );
+  box-shadow: 0 0 8px rgba(9, 211, 188, 0.38);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: calc(var(--z-sticky) + 10);
+  pointer-events: none;
+  contain: strict;
+  will-change: transform;
+}
+
+/* Enhanced Scroll Reveal Choreography (pure opacity + crisp translate3d, 0 scale font-blur snap) */
+.reveal,
+.reveal-left,
+.reveal-right {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 0.45s var(--ease-out-expo),
+    transform 0.45s var(--ease-out-expo);
+}
+
+.reveal-right {
+  transition-delay: 40ms;
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 0.45s var(--ease-out-expo),
+    transform 0.45s var(--ease-out-expo);
+}
+
+.reveal.visible,
+.reveal-left.visible,
+.reveal-right.visible,
+.reveal-scale.visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.stagger > * {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 0.42s var(--ease-smooth-glide),
+    transform 0.42s var(--ease-smooth-glide);
+}
+
+.stagger.visible > * {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.stagger.visible > *:nth-child(1) {
+  transition-delay: 0ms;
+}
+.stagger.visible > *:nth-child(2) {
+  transition-delay: 35ms;
+}
+.stagger.visible > *:nth-child(3) {
+  transition-delay: 70ms;
+}
+.stagger.visible > *:nth-child(4) {
+  transition-delay: 105ms;
+}
+.stagger.visible > *:nth-child(5) {
+  transition-delay: 140ms;
+}
+.stagger.visible > *:nth-child(6) {
+  transition-delay: 175ms;
+}
+.stagger.visible > *:nth-child(7) {
+  transition-delay: 210ms;
+}
+.stagger.visible > *:nth-child(8) {
+  transition-delay: 245ms;
+}
+.stagger.visible > *:nth-child(9) {
+  transition-delay: 280ms;
+}
+.stagger.visible > *:nth-child(10) {
+  transition-delay: 315ms;
+}
+.stagger.visible > *:nth-child(11) {
+  transition-delay: 350ms;
+}
+.stagger.visible > *:nth-child(12) {
+  transition-delay: 385ms;
+}
+
+/* Stable Composited Media Frames (no per-frame JS transform lag behind GPU scroll) */
+.hero__banner-media img,
+.about__photo-frame img,
+.journey__media img {
+  transform: none;
+  backface-visibility: hidden;
+}
+
+/* Tactile Micro-Interactions & Silk Card Elevation */
+.btn--primary,
+.btn--navy {
+  position: relative;
+  overflow: clip;
+  transition:
+    transform 0.35s var(--ease-smooth-glide),
+    box-shadow 0.35s var(--ease-smooth-glide),
+    background-color 0.25s ease;
+}
+
+.btn--primary::after,
+.btn--navy::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.22) 50%,
+    transparent 75%
+  );
+  transform: translateX(-115%);
+  transition: transform 0.65s var(--ease-smooth-glide);
+  pointer-events: none;
+}
+
+.btn--primary:hover::after,
+.btn--navy:hover::after {
+  transform: translateX(115%);
+}
+
+.service-card,
+.doctor-card,
+.package-card,
+.article-card,
+.testimonial-card,
+.quick-strip__card,
+.why-choose__item,
+.breakdown-card {
+  transition:
+    transform 0.45s var(--ease-smooth-glide),
+    box-shadow 0.45s var(--ease-smooth-glide),
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.service-card:hover,
+.doctor-card:hover,
+.article-card:hover,
+.quick-strip__card:hover {
+  transform: translate3d(0, -6px, 0);
+}
+
+.testimonial-card:hover,
+.why-choose__item:hover,
+.breakdown-card:hover {
+  transform: translate3d(0, -4px, 0);
+}
+
+/* Respect Reduced Motion Strictly */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress {
+    display: none;
+  }
+
+  .reveal,
+  .reveal-left,
+  .reveal-right,
+  .reveal-scale,
+  .stagger > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto;
+  }
+
+  .hero__banner-media img,
+  .about__photo-frame img,
+  .journey__media img {
+    transform: none !important;
+  }
+
+  .packages::before,
+  .cta-banner::before,
+  .hero__content,
+  .ecg-line {
+    animation: none !important;
+  }
+
+  .btn--primary::after,
+  .btn--navy::after {
+    display: none;
+  }
+
+  .testimonial-slider__track {
+    transition: none !important;
+  }
+}
+
+/* ==========================================================================
+   34. TESTIMONIALS INTERACTIVE CAROUSEL / SLIDER
+   ========================================================================== */
+
+.testimonials__header--split {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-6);
+  text-align: left;
+  margin-bottom: var(--space-10);
+}
+
+.testimonials__header--split .section-subtitle {
+  margin-inline: 0;
+}
+
+.testimonials__header-content {
+  max-width: 660px;
+}
+
+.testimonials__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.testimonial-slider__btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  color: var(--color-navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}

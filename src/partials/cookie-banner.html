@@ -1,0 +1,31 @@
+  <!-- ===== COOKIE CONSENT BANNER ===== -->
+  <div class="cookie-banner" id="cookieConsentBanner" role="dialog" aria-modal="false" aria-labelledby="cookieBannerTitle" hidden>
+    <div class="cookie-banner__inner">
+      <div class="cookie-banner__copy">
+        <h2 class="cookie-banner__title" id="cookieBannerTitle">Privacy &amp; Cookie Preferences</h2>
+        <p class="cookie-banner__text">
+          We use essential storage to remember your privacy choices. Optional analytics cookies load <strong>only</strong> if you accept them. Read our <a href="cookie-policy.html">Cookie Policy</a> &amp; <a href="privacy-policy.html">Privacy Policy</a>.
+        </p>
+      </div>
+
+      <div class="cookie-banner__settings" id="cookieSettingsPanel" hidden>
+        <label class="cookie-toggle">
+          <input type="checkbox" checked disabled />
+          <span><strong>Essential Storage</strong> (Always active — saves your privacy preference)</span>
+        </label>
+        <div class="cookie-toggle">
+          <input type="checkbox" id="cookieAnalyticsToggle" />
+          <label for="cookieAnalyticsToggle"><strong>Analytics Cookies</strong> (Helps us understand clinic page visits once enabled)</label>
+        </div>
+        <div class="cookie-banner__actions">
+          <button type="button" class="btn btn--primary btn--sm" id="cookieSaveBtn">Save Preferences</button>
+        </div>
+      </div>
+
+      <div class="cookie-banner__actions" id="cookieMainActions">
+        <button type="button" class="btn btn--primary btn--sm" id="cookieAcceptBtn">Accept All</button>
+        <button type="button" class="btn btn--outline btn--sm" id="cookieRejectBtn">Reject Non-Essential</button>
+        <button type="button" class="btn btn--ghost btn--sm" id="cookieSettingsToggleBtn" aria-expanded="false" aria-controls="cookieSettingsPanel">Settings</button>
+      </div>
+    </div>
+  </div>

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+css/styles.css
+css/styles.min.css
+js/lenis.min.js
+js/main.js
+js/main.min.js
+js/articles-data.js
+*.html

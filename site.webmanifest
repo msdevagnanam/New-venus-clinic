@@ -1,0 +1,21 @@
+{
+  "name": "New Venus Clinic",
+  "short_name": "Venus Clinic",
+  "description": "Specialist cardiovascular care, cardiology consultations, ECG, 2D ECHO, TMT, hypertension and diabetes management in Selaiyur, Chennai.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#071447",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

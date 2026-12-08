@@ -1,0 +1,295 @@
+.availability-item__name {
+  display: block;
+  font-size: var(--font-size-base);
+  color: var(--color-white);
+}
+
+.availability-item__role {
+  display: block;
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.availability-item__slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+}
+
+.availability-item__slots .tag-pill {
+  background: rgba(9, 211, 188, 0.16);
+  border-color: rgba(9, 211, 188, 0.36);
+  color: var(--color-primary);
+}
+
+.availability-card__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  padding-top: var(--space-4);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.availability-card__footer a {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Doctor Portraits & Unified Card Top Height */
+.doctor-card__media {
+  position: relative;
+  width: 100%;
+  height: 245px;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-light) 100%);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.doctor-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.doctor-card__media--top img {
+  object-position: center 22%;
+}
+
+.doctor-card:hover .doctor-card__media img {
+  transform: scale(1.04);
+}
+
+.doctor-card__badge-tag--overlay {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  background: rgba(7, 20, 71, 0.92);
+  color: var(--color-white);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.doctor-card__monogram--tall {
+  height: 245px;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-3);
+  text-align: center;
+}
+
+.doctor-card__media--detailed {
+  height: 100%;
+  min-height: 245px;
+  border-bottom: none;
+}
+
+/* Why Choose Us Section */
+.why-choose {
+  background: var(--color-bg);
+}
+
+.why-choose__grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: var(--space-12);
+  align-items: center;
+}
+
+.why-choose__grid > * {
+  min-width: 0;
+}
+
+.why-choose__cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+}
+
+.why-choose__item {
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  transition:
+    border-color var(--transition-base),
+    box-shadow var(--transition-base),
+    transform var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.why-choose__item:hover {
+  border-color: var(--color-primary);
+  background: var(--color-white);
+  box-shadow: var(--shadow-card);
+  transform: translateY(-3px);
+}
+
+.why-choose__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.why-choose__icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.why-choose__title {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-navy);
+  margin-bottom: var(--space-1);
+}
+
+.why-choose__desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  margin-bottom: 0;
+}
+
+/* 4-Card Testimonials 2x2 Layout */
+.testimonials__grid--four {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Press Coverage Images in Articles */
+.article-card__image--press {
+  aspect-ratio: 2 / 1;
+  background: var(--color-navy);
+}
+
+.article-card__image--press img {
+  object-position: center 20%;
+}
+
+.article-featured__photo {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-navy);
+  box-shadow: var(--shadow-md);
+}
+
+.article-featured__photo img {
+  width: 100%;
+  aspect-ratio: 21 / 10;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+.article-featured__photo-caption {
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: linear-gradient(155deg, var(--color-navy) 0%, var(--color-navy-light) 100%);
+}
+
+/* Newsletter Strip */
+.newsletter-band {
+  background: var(--color-bg-alt);
+  border-top: 1px solid var(--color-border-light);
+  padding-block: var(--space-12);
+}
+
+.newsletter-band__inner {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8) var(--space-10);
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--space-8);
+  align-items: center;
+  box-shadow: var(--shadow-card);
+}
+
+.newsletter-band__inner > * {
+  min-width: 0;
+}
+
+.newsletter-band__title {
+  font-size: clamp(1.375rem, 2.2vw, 1.875rem);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-navy);
+  margin-bottom: var(--space-2);
+}
+
+.newsletter-band__text {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+.newsletter-band__phones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.newsletter-band__phone {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.9rem;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-light);
+  color: var(--color-navy);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  transition: background-color var(--transition-fast);
+}
+
+.newsletter-band__phone:hover {
+  background: var(--color-primary);
+}
+
+.newsletter-band__input-row {
+  display: flex;
+  gap: var(--space-3);
+  align-items: stretch;
+}
+
+.newsletter-band__input-row .form-input {
+  flex: 1;
+}
+
+.newsletter-band__status {
+  margin-top: var(--space-3);
+  font-size: var(--font-size-sm);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+  min-height: 1.25rem;
+}
+
+/* Section 32 Responsive Rules */
+@media (max-width: 960px) {
+  .quick-strip__grid,
+  .journey__intro,
+  .clinic-booking__grid,
+  .why-choose__grid,
+  .newsletter-band__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .journey__intro {
+    gap: var(--space-6);
+    margin-bottom: var(--space-10);
+  }
+}

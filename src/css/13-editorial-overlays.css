@@ -1,0 +1,286 @@
+.article-card__cover-topic {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-navy);
+  line-height: var(--line-height-snug);
+}
+
+/* Homepage Appointment Channels */
+.appointment-channels {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 320px;
+}
+
+.appointment-channel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4) var(--space-5);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-lg);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+a.appointment-channel:hover {
+  background: rgba(9, 211, 188, 0.14);
+  border-color: var(--color-primary);
+}
+
+.appointment-channel__label {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wider);
+  color: var(--color-primary);
+}
+
+.appointment-channel strong {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-white);
+}
+
+/* Desktop Header Fit & Responsive Safety */
+@media (max-width: 1200px) {
+  .header__nav-link {
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .header__phone {
+    display: none;
+  }
+
+  .hero__float-card--top {
+    right: 12px;
+  }
+
+  .hero__float-card--bottom {
+    left: 12px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .trust-band__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero__opd-strip {
+    text-align: left;
+  }
+
+  .appointment-channels {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .trust-band__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__opd-strip {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+    text-align: center;
+  }
+
+  .about__clinic-panel {
+    padding: var(--space-6);
+  }
+
+  .about__clinic-hours {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Hero Visual Stack & Non-Overlapping Highlight Cards */
+.hero__visual-stack {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.hero__highlights-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.hero__highlight-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+@media (max-width: 1260px) {
+  .header__phone {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  .header__inner {
+    height: 68px;
+    gap: var(--space-2);
+  }
+
+  .header__logo img {
+    height: 26px;
+  }
+
+  .header__actions {
+    margin-left: auto;
+    gap: var(--space-2);
+  }
+
+  .header__actions .btn {
+    padding: 0.5rem 0.75rem;
+    font-size: var(--font-size-xs);
+  }
+
+  .hero__highlights-row {
+    grid-template-columns: 1fr;
+  }
+
+  .whatsapp-float {
+    width: 48px;
+    height: 48px;
+    bottom: 16px;
+    right: 16px;
+  }
+
+  .whatsapp-float svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-width: 360px) {
+  .header__logo img {
+    height: 22px;
+  }
+
+  .header__actions .btn {
+    padding: 0.45rem 0.6rem;
+  }
+}
+
+/* ==========================================================================
+   23. INTERNAL PAGE VISUAL REFINEMENTS
+   ========================================================================== */
+
+/* Equal-height Package Cards & Aligned Buttons */
+.package-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.package-card__list {
+  flex: 1;
+}
+
+/* Detailed Doctor Directory Monogram Sidebar */
+.doctor-card__monogram-panel {
+  background: linear-gradient(155deg, var(--color-navy) 0%, var(--color-navy-light) 100%);
+  padding: var(--space-8) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--space-3);
+}
+
+.doctor-card__monogram-panel--alt {
+  background: linear-gradient(155deg, var(--color-navy-light) 0%, #10326b 100%);
+}
+
+.doctor-card__monogram-panel .doctor-card__initials {
+  width: 68px;
+  height: 68px;
+  font-size: var(--font-size-xl);
+}
+
+.doctor-card__monogram-panel .doctor-card__badge-tag {
+  text-align: center;
+}
+
+/* Featured Article Editorial Masthead */
+.article-featured__masthead {
+  background: linear-gradient(155deg, var(--color-navy) 0%, var(--color-navy-light) 100%);
+  color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 260px;
+  position: relative;
+  overflow: hidden;
+}
+
+.article-featured__masthead::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(9, 211, 188, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(9, 211, 188, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+  pointer-events: none;
+}
+
+.article-featured__masthead > * {
+  position: relative;
+  z-index: 2;
+}
+
+.article-featured__kicker {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wider);
+  color: var(--color-primary);
+}
+
+.article-featured__headline {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-white);
+  line-height: var(--line-height-snug);
+  margin-block: var(--space-4);
+}
+
+.article-featured__source {
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* ==========================================================================
+   24. MOBILE OVERFLOW GUARD & DETAILED DOCTOR CARD FIX
+   ========================================================================== */
+
+/* Prevent pre-reveal horizontal transforms from triggering mobile viewport zoom-out */
+main,
+section,
+.page-header,
+.service-detail {
+  overflow-x: clip;
+}

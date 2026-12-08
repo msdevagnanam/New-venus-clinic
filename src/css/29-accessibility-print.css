@@ -1,0 +1,240 @@
+/* ==========================================================================
+   29. WCAG 2.2 AA CONTRAST OVERRIDES, 44px TAP TARGETS & PRINT STYLES
+   ========================================================================== */
+
+/* Transparent picture wrappers preserve exact container layout rules */
+picture {
+  display: contents;
+}
+
+/* Signature clinical teal foregrounds (#09D3BC) across light surfaces */
+.section-label,
+.section-label.u-text-primary,
+.hero__title-accent,
+.btn--outline:hover,
+.btn--ghost:hover,
+.nav-dropdown__item svg,
+.header__phone svg,
+.mobile-nav__link.active,
+.mobile-nav__sub-link:hover,
+.mobile-nav__info-links a:hover,
+.about__feature-icon,
+.service-card__icon--primary,
+.service-card__link,
+.doctor-card__placeholder,
+.doctor-card__specialty,
+.doctor-card__timing svg,
+.testimonial-card__quote,
+.testimonial-card__avatar,
+.article-card__tag,
+.article-card__read,
+.article-card__cover-kicker,
+.contact__info-icon,
+.contact__info-text a,
+.service-detail__icon-box--primary,
+.breakdown-card__icon,
+.booking-note svg,
+.hero__promo-cta,
+.quick-strip__icon,
+.quick-strip__link,
+.why-choose__icon,
+.trust-band__num,
+.about__clinic-eyebrow,
+.hero__opd-value a:hover,
+.founder__role,
+.doctor-card--interactive:hover .doctor-card__name,
+.doctor-schedule-card__role,
+.doctor-profile__degrees,
+.doctor-profile__stat-label,
+.doctor-credential-card__title svg,
+.doctor-specialty-card__icon,
+.doctor-specialty-list li svg,
+.other-doctor-card__role,
+.other-doctor-card:hover .other-doctor-card__link,
+.recent-post-row__meta,
+.article-takeaways__list li svg,
+.article-sidebar-post__date,
+.newsletter-band__status,
+.u-link-primary,
+.u-link-primary-dark {
+  color: var(--color-primary);
+}
+
+/* Muted captions & subtitles on light surfaces (>= 7.1:1 contrast) */
+.hero__stat-label,
+.hero__float-subtext,
+.hero__opd-label,
+.about__feature-desc,
+.about__clinic-hours span,
+.doctor-card__timing,
+.journey__step-desc,
+.testimonial-card__role,
+.article-card__meta,
+.page-header__breadcrumb {
+  color: var(--color-text-muted-light);
+}
+
+.page-header__breadcrumb a:hover {
+  color: var(--color-primary);
+}
+
+/* Keep high-contrast bright teal (#09D3BC = 9.21:1) on dark navy surfaces */
+.packages .section-label,
+.packages .section-label.u-text-primary,
+.cta-banner .section-label,
+.cta-banner .section-label.u-text-primary,
+.service-card--featured .service-card__link,
+.service-card--featured .service-card__highlights-title,
+.availability-card__eyebrow,
+.availability-item__slots .tag-pill,
+.availability-card__footer a,
+.doctor-card__monogram .doctor-card__initials,
+.article-card__cover--navy .article-card__cover-kicker,
+.article-featured__kicker,
+.founder__exp-badge strong,
+.stats-band__icon,
+.video-spotlight__kicker,
+.hero__ecg-pill,
+.hero__ecg-eyebrow,
+.hero__promo-icon,
+.u-hero-badge-sub,
+.notice-banner.u-notice-glass .u-link-primary,
+.footer .u-link-primary,
+.header__topbar-link svg,
+.header__topbar-link:hover,
+.header__topbar-wa:hover,
+.footer__link:hover,
+.footer__contact-item svg,
+.footer__bottom-links a:hover,
+.footer__cookie-btn:hover,
+.footer__cookie-btn:focus-visible {
+  color: var(--color-primary);
+}
+
+/* Dark button outline on dark services/packages backgrounds */
+.u-btn-outline-light:hover {
+  color: var(--color-white);
+  border-color: var(--color-white);
+}
+
+/* WCAG 2.2 AA Tap Targets >= 44x44px */
+.menu-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  width: 44px;
+  height: 44px;
+  padding: 12px 8px;
+  justify-content: center;
+}
+
+.mobile-nav__sub-toggle,
+.mobile-nav__close,
+.footer__social-link {
+  min-width: 44px;
+  min-height: 44px;
+  width: 44px;
+  height: 44px;
+}
+
+.nav-dropdown__caret {
+  min-width: 44px;
+  min-height: 44px;
+  width: 44px;
+  height: 44px;
+}
+
+.testimonial-slider__dot {
+  position: relative;
+}
+
+.testimonial-slider__dot::after {
+  content: '';
+  position: absolute;
+  inset: -17px -6px;
+}
+
+.footer__cookie-btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .footer__link,
+  .footer__bottom-links a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+/* ==========================================================================
+   PRINT STYLESHEET (Packages, Appointments, Doctor Profiles & Articles)
+   ========================================================================== */
+@media print {
+  .header,
+  .mobile-nav,
+  .mobile-nav-backdrop,
+  .whatsapp-float,
+  .back-to-top,
+  .scroll-progress,
+  .cookie-banner,
+  .footer__social,
+  .footer__bottom-links,
+  .cta-banner,
+  .newsletter-band,
+  .hero__actions,
+  .btn {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  .section,
+  .page-header,
+  .hero.hero--banner {
+    padding: 16pt 0 !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    min-height: auto !important;
+  }
+
+  .hero__title,
+  .section-title,
+  .page-header__title,
+  h1,
+  h2,
+  h3,
+  p,
+  li {
+    color: #000000 !important;
+  }
+
+  .package-card,
+  .availability-card,
+  .service-card--featured,
+  .footer {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+  }
+
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
+    font-size: 9pt;
+    color: #334155;
+  }
+
+  .article-card,
+  .doctor-card,
+  .package-card,
+  .faq-item {
+    break-inside: avoid;
+  }
+}

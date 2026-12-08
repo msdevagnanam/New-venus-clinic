@@ -1,0 +1,61 @@
+Options -Indexes
+ErrorDocument 404 /404.html
+
+# Block access to hidden dotfiles, repo configs & build source directories
+RedirectMatch 404 /\.(?!well-known)
+RedirectMatch 404 ^/(?:src|scripts|node_modules|tests|package(?:-lock)?\.json|eslint\.config\.mjs)(?:/|$)
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; frame-src https://www.google.com https://maps.google.com https://www.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml application/xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType text/css "access plus 1 day"
+  ExpiresByType application/javascript "access plus 1 day"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Force HTTPS and non-www canonical domain
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://newvenusclinic.com%{REQUEST_URI} [R=301,L]
+
+  # Legacy WordPress path 301 redirects
+  RewriteRule ^about-us/?$ /about.html [R=301,L]
+  RewriteRule ^services/?$ /services.html [R=301,L]
+  RewriteRule ^doctors/?$ /doctors.html [R=301,L]
+  RewriteRule ^articles/?$ /articles.html [R=301,L]
+  RewriteRule ^appointments/?$ /appointments.html [R=301,L]
+  RewriteRule ^wpbc-booking/?$ /appointments.html [R=301,L]
+  RewriteRule ^contact-us/?$ /contact.html [R=301,L]
+  RewriteRule ^dr-c-r-madhu-prabhu-doss/?$ /dr-c-r-madhu-prabhu-doss.html [R=301,L]
+  RewriteRule ^dr-shanmuga-ashok/?$ /dr-shanmuga-ashok.html [R=301,L]
+  RewriteRule ^dr-madhavan/?$ /dr-madhavan.html [R=301,L]
+  RewriteRule ^dr-vadhana/?$ /dr-vadhana.html [R=301,L]
+  RewriteRule ^76-year-old-gets-infected-stent-removed-from-heart/?$ /article.html?slug=76-year-old-gets-infected-stent-removed-from-heart [R=301,L]
+  RewriteRule ^blog1/?$ /article.html?slug=complex-stent-extraction-express [R=301,L]
+  RewriteRule ^blog2/?$ /article.html?slug=intracoronary-stent-extraction-tamil [R=301,L]
+  RewriteRule ^blog3/?$ /article.html?slug=tamil-stent-equipment-saved [R=301,L]
+  RewriteRule ^blog4/?$ /article.html?slug=telugu-rare-treatment [R=301,L]
+  RewriteRule ^blog5/?$ /article.html?slug=hindi-bypass-surgery-life [R=301,L]
+  RewriteRule ^blog6/?$ /article.html?slug=apollo-omr-stent-extraction-tamil [R=301,L]
+  RewriteRule ^blog8/?$ /article.html?slug=man-treated-for-cardiac-stent-infection [R=301,L]
+</IfModule>
