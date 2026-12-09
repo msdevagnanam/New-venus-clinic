@@ -279,3 +279,28 @@
   flex-wrap: wrap;
   gap: var(--space-2);
 }
+
+/* Sticky Info & Schedule Rail for Split Form Layouts (desktop >= 961px) */
+@media (min-width: 961px) {
+  .contact__grid--sticky {
+    align-items: start;
+  }
+
+  .contact__info--sticky {
+    position: sticky;
+    top: 98px;
+    gap: var(--space-5);
+  }
+
+  .contact__info--sticky .contact__info-card {
+    padding: var(--space-5);
+  }
+
+  .contact__info--sticky .schedule-list {
+    padding: var(--space-5) var(--space-6);
+  }
+
+  .contact__info--sticky .schedule-item {
+    padding-block: var(--space-3);
+  }
+}
