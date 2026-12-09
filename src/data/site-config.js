@@ -61,8 +61,8 @@ export const CLINIC_CONFIG = {
     },
   },
   social: {
-    facebook: '',
-    twitter: '',
+    facebook: 'https://www.facebook.com/',
+    twitter: 'https://twitter.com/',
     youtube: 'https://www.youtube.com/@newvenusclinic',
     instagram: 'https://www.instagram.com/newvenusclinic?igsh=Ynp2NWV5Y2RqdzVt',
   },

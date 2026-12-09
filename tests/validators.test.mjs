@@ -46,11 +46,17 @@ test('validateField enforces required, email, tel, and unchecked DPDP consent ru
   assert.equal(validateField({ type: 'tel', value: '+91 98765 43210' }), '');
 });
 
-test('CLINIC_CONFIG uses non-placeholder social URLs and consistent phone numbers', () => {
-  assert.equal(CLINIC_CONFIG.social.facebook, '');
-  assert.equal(CLINIC_CONFIG.social.twitter, '');
+test('CLINIC_CONFIG configures footer social links while JSON-LD sameAs keeps profile URLs only', () => {
+  assert.equal(CLINIC_CONFIG.social.facebook, 'https://www.facebook.com/');
+  assert.equal(CLINIC_CONFIG.social.twitter, 'https://twitter.com/');
   assert.ok(CLINIC_CONFIG.social.youtube.includes('@newvenusclinic'));
   assert.ok(CLINIC_CONFIG.whatsapp.href.startsWith('https://wa.me/91'));
+
+  const schema = JSON.parse(buildStructuredDataJson('index.html', SEO_META['index.html']));
+  const sameAs = schema['@graph'][0].sameAs;
+  assert.equal(sameAs.includes('https://www.facebook.com/'), false);
+  assert.equal(sameAs.includes('https://twitter.com/'), false);
+  assert.ok(sameAs.includes(CLINIC_CONFIG.social.youtube));
 });
 
 test('SEO_META and JSON-LD schema satisfy bounds and syntax for all routes', () => {

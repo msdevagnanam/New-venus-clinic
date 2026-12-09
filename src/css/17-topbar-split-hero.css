@@ -16,10 +16,12 @@
   position: relative;
   z-index: 3;
   width: 100%;
+  max-width: 1440px;
+  padding-inline: clamp(var(--space-6), 2.2vw, var(--space-8));
 }
 
 .hero__content--banner {
-  max-width: 560px;
+  max-width: 550px;
 }
 
 .hero__content--banner .hero__badge {
@@ -120,12 +122,24 @@
   top: 112px;
   right: 0;
   bottom: 0;
-  width: 60%;
-  max-width: 900px;
+  width: 57%;
+  max-width: 1040px;
   z-index: 1;
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.85) 5%, #000 11%);
-  mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.85) 5%, #000 11%);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.5) 8%,
+    rgba(0, 0, 0, 0.92) 15%,
+    #000 22%
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.5) 8%,
+    rgba(0, 0, 0, 0.92) 15%,
+    #000 22%
+  );
 }
 
 .hero__banner-media img {
@@ -144,9 +158,10 @@
   background: linear-gradient(
     90deg,
     #f6fafc 0%,
-    rgba(246, 250, 252, 0.98) 40%,
-    rgba(246, 250, 252, 0.7) 43.5%,
-    rgba(246, 250, 252, 0) 47.5%
+    rgba(246, 250, 252, 0.99) 41%,
+    rgba(246, 250, 252, 0.84) 45%,
+    rgba(246, 250, 252, 0.36) 48.5%,
+    rgba(246, 250, 252, 0) 52.5%
   );
 }
 
@@ -185,6 +200,16 @@
   display: block;
   font-size: 0.72rem;
   color: var(--color-text-secondary);
+}
+
+@media (max-width: 1360px) and (min-width: 1201px) {
+  .hero__content--banner {
+    max-width: 500px;
+  }
+
+  .hero__content--banner .hero__title {
+    font-size: clamp(2.15rem, 3.3vw, 2.95rem);
+  }
 }
 
 @media (max-width: 1200px) and (min-width: 901px) {

@@ -70,9 +70,18 @@ const SERVICES_FAQS = [
   },
 ];
 
+function isProfileUrl(url) {
+  if (!url) return false;
+  try {
+    return new URL(url).pathname.replaceAll('/', '').length > 0;
+  } catch {
+    return false;
+  }
+}
+
 function buildClinicEntity() {
   const base = CLINIC_CONFIG.siteUrl;
-  const sameAs = Object.values(CLINIC_CONFIG.social).filter(Boolean);
+  const sameAs = Object.values(CLINIC_CONFIG.social).filter(isProfileUrl);
   return {
     '@type': 'MedicalClinic',
     '@id': `${base}/#clinic`,

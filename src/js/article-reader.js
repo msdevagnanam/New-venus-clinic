@@ -1,5 +1,6 @@
 import { CLINIC_CONFIG } from '../data/site-config.js';
 import { syncScrollLayout } from './smooth-scroll.js';
+import { refreshScrollReveals } from './animations.js';
 
 function initArticleFilter() {
   const buttons = document.querySelectorAll('[data-article-filter]');
@@ -25,6 +26,7 @@ function initArticleFilter() {
         countLabel.textContent =
           'Showing ' + visibleCount + (visibleCount === 1 ? ' article' : ' articles');
       }
+      refreshScrollReveals();
       syncScrollLayout();
     });
   });

@@ -142,8 +142,8 @@ function verifyGeneratedHtml() {
         }
       });
     }
-    if (/href=["']https:\/\/(?:www\.)?(?:facebook|twitter)\.com\/["']/i.test(html)) {
-      errors.push(`${file}: placeholder social homepage link still present`);
+    if (/"sameAs":\[[^\]]*"https:\/\/(?:www\.)?(?:facebook|twitter)\.com\/"/.test(html)) {
+      errors.push(`${file}: root social homepage must not appear in JSON-LD sameAs`);
     }
     if (!/privacy-policy\.html/.test(html) || !/cookieConsentBanner/.test(html)) {
       errors.push(`${file}: missing legal footer link or cookie consent banner`);

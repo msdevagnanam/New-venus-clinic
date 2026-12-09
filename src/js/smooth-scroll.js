@@ -113,7 +113,7 @@ function bindAnchorScrolling() {
       if (!target) return;
       e.preventDefault();
       requestAnimationFrame(() => {
-        smoothScrollTo(target, -(getHeaderHeight() + 20), 0.9);
+        smoothScrollTo(target, -(getHeaderHeight() + 20), 1.05);
       });
     });
   });
@@ -141,7 +141,7 @@ export function initSmoothScroll() {
 
   if (!prefersReducedMotion && !isTouchOrIOS && typeof window.Lenis === 'function') {
     lenisInstance = new Lenis({
-      lerp: 0.1,
+      lerp: 0.085,
       smoothWheel: true,
       syncTouch: false,
       wheelMultiplier: 1,

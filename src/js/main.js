@@ -21,11 +21,11 @@ function bootstrapClinicApp() {
   initNavigation();
   initConsentAndBranding();
   initAnalytics();
+  initArticles();
   initAnimations();
   initForms();
   initCarousels();
   initFaqAccordions();
-  initArticles();
 }
 
 bootstrapClinicApp();
